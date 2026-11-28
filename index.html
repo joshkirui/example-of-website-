@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zesta Tomato Sauce | Fresh From the Vine</title>
+  <meta name="description" content="Zesta Tomato Sauce — rich, authentic flavor made from sun-ripened tomatoes." />
+  <style>
+    :root {
+      --red: #c1272d;
+      --dark-red: #8e1b20;
+      --green: #2f6b3c;
+      --cream: #fff8ec;
+      --ink: #2b1d16;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background: var(--cream);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--red);
+      color: #fff;
+      padding: 1rem 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 6px rgba(0,0,0,.2);
+    }
+    .logo { font-size: 1.6rem; font-weight: 800; letter-spacing: 1px; }
+    .logo span { color: #ffd166; }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-weight: 600;
+    }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      background: linear-gradient(rgba(142,27,32,.85), rgba(47,107,60,.85)),
+                  url("https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=1600&q=80") center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 7rem 1rem;
+    }
+    .hero h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: 1rem; }
+    .hero p { font-size: 1.25rem; max-width: 600px; margin: 0 auto 2rem; }
+    .btn {
+      display: inline-block;
+      background: #ffd166;
+      color: var(--ink);
+      padding: .8rem 1.8rem;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .btn:hover { background: #ffdf8a; }
+    section { padding: 4rem 5%; }
+    .section-title { text-align: center; color: var(--red); margin-bottom: 2rem; font-size: 2rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,.08);
+      text-align: center;
+    }
+    .card h3 { color: var(--green); margin-bottom: .5rem; }
+    .about {
+      background: #fff;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+      align-items: center;
+      justify-content: center;
+    }
+    .about > div { flex: 1 1 320px; max-width: 560px; }
+    footer {
+      background: var(--dark-red);
+      color: #fff;
+      text-align: center;
+      padding: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Zesta<span>.</span></div>
+    <nav>
+      <a href="#features">Why Zesta</a>
+      <a href="#about">Our Story</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Taste the Zest of Real Tomatoes</h1>
+    <p>Sun-ripened tomatoes, simple ingredients, and a whole lot of love — that's the Zesta difference in every jar.</p>
+    <a class="btn" href="#features">Discover Zesta</a>
+  </div>
+
+  <section id="features">
+    <h2 class="section-title">Why Choose Zesta?</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Fresh Ingredients</h3>
+        <p>Made from tomatoes picked at peak ripeness for naturally sweet, rich flavor.</p>
+      </div>
+      <div class="card">
+        <h3>Nothing Artificial</h3>
+        <p>No preservatives, no artificial colors — just honest, wholesome goodness.</p>
+      </div>
+      <div class="card">
+        <h3>Authentic Taste</h3>
+        <p>A slow-simmered recipe that brings the taste of home to your table.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <h2 class="section-title" style="text-align:left;">Our Story</h2>
+      <p>Zesta began in a small kitchen with a big idea: tomato sauce should taste like tomatoes. We spent years perfecting our recipe so that every spoonful delivers the bright, zesty flavor of the harvest.</p>
+      <p>Today, Zesta brings that same commitment to families everywhere — one delicious jar at a time.</p>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=800&q=80" alt="Fresh tomatoes" style="width:100%;border-radius:12px;" />
+    </div>
+  </section>
+
+  <section id="contact" style="text-align:center;background:#fff;">
+    <h2 class="section-title">Get in Touch</h2>
+    <p>Have a question or a recipe to share? We'd love to hear from you.</p>
+    <p style="margin-top:1rem;"><a href="mailto:hello@zesta.example" style="color:var(--red);font-weight:700;">hello@zesta.example</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Zesta Tomato Sauce. Made with love.</p>
+  </footer>
+</body>
+</html>
